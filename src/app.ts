@@ -91,6 +91,9 @@ import dashboardRouter from "./routes/dashboard.routes";
 import notificationRouter from "./routes/notification.routes";
 import taskAssignmentRouter from "./routes/task-assignment.routes";
 
+import boardRouter from "./routes/board.routes";
+import taskRouter from "./routes/task.routes";
+
 import {
   requireAuth,
   checkPermission,
@@ -143,6 +146,10 @@ app.use(
 );
 
 app.use("/api/notifications", notificationRouter);
+
+app.use("/api/boards", boardRouter);
+
+app.use("/api/tasks", taskRouter);
 
 app.use("/api/tasks", taskAssignmentRouter);
 

@@ -46,6 +46,11 @@ const permissions: Record<string, string[]> = {
     "user:update",
     "user:delete",
     "user:set-role",
+    "workflow:create",
+    "workflow:list",
+    "workflow:get",
+    "workflow:update",
+    "workflow:delete",
   ],
 
   manager: [
@@ -57,12 +62,19 @@ const permissions: Record<string, string[]> = {
     "dashboard:view",
     "user:list",
     "user:get",
+    "workflow:create",
+    "workflow:list",
+    "workflow:get",
+    "workflow:update",
+    "workflow:delete",
   ],
 
   employee: [
     "task:list",
     "task:get",
     "task:update",
+    "workflow:list",
+    "workflow:get",
   ],
 };
 
